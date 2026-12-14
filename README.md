@@ -16,6 +16,10 @@ The ticker BBBY belonged to different issuers in 2021 and 2025. Try `automorphic
 
 Trace a changed number to the filings behind it. A reclassification can look like a correction. The published snapshot is for inspection and contains look-ahead bias.
 
+**[Daily Essence](https://automorphic-research.github.io/daily-essence/) · 每日精华**
+
+When could you first cite the minutes of a central bank meeting? Explore the timeline and [inspect the code](https://github.com/automorphic-research/daily-essence).
+
 ---
 
 My background is in financial administration, internal audit and risk controls. I welcome [counterexamples with public sources](https://github.com/automorphic-research/pit-spine-us/discussions).
