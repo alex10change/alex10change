@@ -16,10 +16,6 @@ The ticker BBBY belonged to different issuers in 2021 and 2025. Try `automorphic
 
 Trace a changed number to the filings behind it. A reclassification can look like a correction. The published snapshot is for inspection and contains look-ahead bias.
 
-**[Evidence Gate](https://github.com/alex10change/evidence-gate)**
-
-Define what counts as evidence before comparing answers from research agents.
-
 ---
 
 My background is in financial administration, internal audit and risk controls. I welcome [counterexamples with public sources](https://github.com/automorphic-research/pit-spine-us/discussions).
