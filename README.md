@@ -1,44 +1,27 @@
-# Alex · @alex10change
+# Alex
 
-**AI systems · Quantitative research · Risk & governance**
+Founder of [Automorphic Research · 得一研究](https://github.com/automorphic-research)
 
-I build research tools where engineering, finance and audit meet. My focus is not just getting AI to produce an answer, but making the evidence behind that answer reproducible, reviewable and suitable for human decisions.
+I build tools for checking historical financial data. A question I keep returning to is simple enough to ask and surprisingly hard to answer. **What could a researcher have known on that day?**
 
-[Research portfolio / 研究主页](https://alex10change.github.io/) · [Open-source projects](#selected-projects)
+[Research portfolio](https://alex10change.github.io/) · [LinkedIn](https://www.linkedin.com/in/chengzhi-sun-a25027283/) · [Lab](https://automorphic-research.github.io/)
 
-## Selected projects
+## Selected work
 
-| Project | What it explores |
-| --- | --- |
-| [**evidence-gate**](https://github.com/alex10change/evidence-gate) | Evidence contracts, point-in-time checks and outcome-based calibration for AI-assisted research. |
-| [**agent-foundry-kit**](https://github.com/alex10change/agent-foundry-kit) | Bounded, provider-neutral agent workflows: goals, verification, human review and recovery. Alpha-stage toolkit. |
-| [**md-toc**](https://github.com/alex10change/md-toc) | A minimal, dependency-free Python CLI for Markdown navigation. |
+**[Automorphic PIT](https://github.com/automorphic-research/pit-spine-us)**
 
-## Research agenda
+The ticker BBBY belonged to different issuers in 2021 and 2025. Try `automorphic-pit demo` to see how an issuer check catches a misleading join.
 
-- **Systematic investing:** LLM-assisted financial text research, machine-learning factor models, transaction costs and out-of-sample evaluation.
-- **Risk-aware decision systems:** volatility regimes, portfolio drawdown control and evidence-based risk assessment.
-- **Agent engineering:** clear task boundaries, deterministic verification, reproducible research, and human oversight.
+**[Accounting Revisions](https://github.com/automorphic-research/accounting-revisions-us) · Preview**
 
-My ongoing independent research platform, **AIM**, connects these interests. Proprietary methods and trading results remain private; the public repositories share reusable research and governance tooling rather than investment recommendations.
+Trace a changed number to the filings behind it. A reclassification can look like a correction. The published snapshot is for inspection and contains look-ahead bias.
 
-## Background
+**[Evidence Gate](https://github.com/alex10change/evidence-gate)**
 
-MBA · Nankai University  
-M.Eng. · Software Engineering, University of Electronic Science and Technology of China  
-B.Eng. · Electrical Engineering & Automation, Tianjin University of Science & Technology
-
-Professional credentials: CPA Australia · CGMA
-
-Professional experience in financial administration, internal audit, risk controls and cross-functional coordination. Technical interests include Python, SQL, empirical evaluation and AI-assisted workflow design.
-
-## Let's collaborate
-
-Open to research discussions and practical collaboration in AI applications, financial technology, model governance and early-stage product development. For technical feedback, use the relevant repository's Issues.
+Define what counts as evidence before comparing answers from research agents.
 
 ---
 
-**中文简介**  
-我关注人工智能、量化金融与风险治理的交叉领域。以工程和审计思维构建可验证、可追溯、可复现的 AI 研究系统，而非仅追求模型输出或回测表现。公开项目侧重证据校验、Agent 工作流与实用工具。
+My background is in financial administration, internal audit and risk controls. I welcome [counterexamples with public sources](https://github.com/automorphic-research/pit-spine-us/discussions).
 
-[查看完整中英双语研究主页](https://alex10change.github.io/)
+我在得一研究做开源数据核验工具，关注历史数据中容易被忽略的时间和身份问题。
